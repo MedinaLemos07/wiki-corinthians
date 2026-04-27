@@ -1,0 +1,243 @@
+/* ================================================
+   WIKI CORINTHIANS - ARQUIVO DE ESTILOS
+   Feito por: Luan Medina
+   ================================================ */
+
+
+/* Importando fontes do Google */
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&family=Open+Sans&display=swap');
+
+
+/* Zerando o padrao do navegador */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* Estilo geral da pagina */
+body {
+    font-family: 'Open Sans', sans-serif;
+    background-color: #f5f5f5;
+    color: #222222;
+    line-height: 1.7;
+}
+
+
+/* ========================
+   HEADER
+   ======================== */
+
+header {
+    background-color: #000000;
+    text-align: center;
+    padding: 15px;
+}
+
+/* Logo do clube */
+header img {
+    width: 200px;
+    height: 200px;
+    display: block;
+    margin: 0 auto 8px auto;
+}
+
+/* Titulo principal - BRANCO para aparecer no fundo preto */
+header h1 {
+    font-family: 'Oswald', sans-serif;
+    font-size: 2.5em;
+    color: #ffffff;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+/* Subtitulo do header */
+header p {
+    color: #cccccc;
+    font-size: 1em;
+    margin-top: 5px;
+}
+
+
+/* ========================
+   NAVEGACAO
+   ======================== */
+
+nav {
+    background-color: #1a1a1a;
+    text-align: center;
+    padding: 12px;
+}
+
+nav ul {
+    list-style: none;
+}
+
+nav ul li {
+    display: inline;
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: #ffffff;
+    text-decoration: none;
+    font-family: 'Oswald', sans-serif;
+    font-size: 1.1em;
+    text-transform: uppercase;
+    padding: 5px 10px;
+}
+
+/* Efeito ao passar o mouse */
+nav ul li a:hover {
+    background-color: #ffffff;
+    color: #000000;
+    border-radius: 3px;
+}
+
+
+/* ========================
+   CONTEUDO PRINCIPAL
+   ======================== */
+
+main {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+
+/* ========================
+   SECAO
+   ======================== */
+
+section {
+    background-color: #ffffff;
+    border: 1px solid #dddddd;
+    border-radius: 6px;
+    padding: 25px 30px;
+    margin-bottom: 25px;
+}
+
+
+/* ========================
+   TITULOS
+   ======================== */
+
+h1 {
+    font-family: 'Oswald', sans-serif;
+    font-size: 2em;
+    color: #000000;
+    border-bottom: 3px solid #000000;
+    padding-bottom: 8px;
+    margin-bottom: 15px;
+}
+
+h2 {
+    font-family: 'Oswald', sans-serif;
+    font-size: 1.6em;
+    color: #1a1a1a;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+h3 {
+    font-family: 'Oswald', sans-serif;
+    font-size: 1.2em;
+    color: #333333;
+    margin-top: 15px;
+    margin-bottom: 8px;
+}
+
+
+/* ========================
+   TEXTO E LISTAS
+   ======================== */
+
+p {
+    margin-bottom: 15px;
+    text-align: justify;
+}
+
+ul {
+    padding-left: 20px;
+    margin-bottom: 15px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+article {
+    margin-top: 20px;
+}
+
+
+/* ========================
+   CAIXA DE DESTAQUE
+   ======================== */
+
+.destaque {
+    background-color: #000000;
+    color: #ffffff;
+    padding: 20px;
+    border-radius: 5px;
+    text-align: center;
+    margin: 20px 0;
+}
+
+
+/* ========================
+   IMAGENS
+   ======================== */
+
+/* Imagem grande */
+.imagem-larga {
+    width: 100%;
+    max-height: 420px;
+    object-fit: cover;
+    border-radius: 5px;
+    display: block;
+    margin: 15px 0;
+}
+
+/* Imagem media */
+.imagem-media {
+    width: 60%;
+    max-height: 300px;
+    object-fit: cover;
+    border-radius: 5px;
+    display: block;
+    margin: 15px auto;
+}
+
+
+/* ========================
+   FOOTER
+   ======================== */
+
+footer {
+    background-color: #000000;
+    color: #aaaaaa;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    font-size: 0.85em;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+}
+
+/* Primeira linha do footer em branco e maior */
+footer p:first-child {
+    font-family: 'Oswald', sans-serif;
+    font-size: 1.1em;
+    color: #ffffff;
+    letter-spacing: 1px;
+}
+
+/* Nome do dev em branco */
+footer strong {
+    color: #ffffff;
+}
